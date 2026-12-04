@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060A11"/>
+      <stop offset="55%" stop-color="#09101C"/>
+      <stop offset="100%" stop-color="#05080F"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="76%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#060A11" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#1E293B" opacity="0.55"/>
+    </pattern>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+      .flow { stroke-dasharray: 6 6; animation: dash 18s linear infinite; }
+      .pulse { animation: pulse 2.6s ease-in-out infinite; }
+      @keyframes dash {
+        to { stroke-dashoffset: -180; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base Surface -->
+  <rect width="1200" height="380" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="380" rx="18" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="378.5" rx="17.25" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Metadata Bar -->
+  <text x="56" y="48" class="mono" font-size="12" fill="#475569" letter-spacing="3">// 00 · IDENTITY</text>
+  <line x1="56" y1="68" x2="1144" y2="68" stroke="#1E293B" stroke-width="1" opacity="0.7"/>
+
+  <g transform="translate(888, 36)">
+    <circle cx="6" cy="7" r="4" fill="#38BDF8" class="pulse"/>
+    <text x="20" y="11" class="mono" font-size="11.5" fill="#94A3B8" letter-spacing="1.8">SYSTEMS · APIS · INTERFACES</text>
+  </g>
+
+  <!-- Left Editorial Block -->
+  <g transform="translate(56, 134)">
+    <text x="0" y="0" class="sans" font-size="50" font-weight="800" fill="#F8FAFC" letter-spacing="-1">SAKTHI KUMAR B</text>
+
+    <!-- Primary Role -->
+    <g transform="translate(0, 22)">
+      <rect x="0" y="0" width="212" height="34" rx="8" fill="#091D2C" stroke="#164E63" stroke-width="1.2"/>
+      <text x="16" y="22" class="sans" font-size="16" font-weight="700" fill="#38BDF8" letter-spacing="0.4">Product Engineer</text>
+      <text x="228" y="22" class="mono" font-size="12.5" fill="#64748B">+ DA &amp; ML</text>
+    </g>
+
+    <!-- Concise Thesis -->
+    <text x="0" y="96" class="sans" font-size="16.5" fill="#CBD5E1" font-weight="400">Building end-to-end software products from architecture to interface.</text>
+    <text x="0" y="124" class="sans" font-size="15" fill="#64748B" font-weight="400">Clean backends, reliable APIs, and data-informed user experiences.</text>
+
+    <!-- Bottom Signature Line -->
+    <rect x="0" y="156" width="220" height="2" rx="1" fill="url(#accent-line)"/>
+  </g>
+
+  <!-- Right Architectural Pipeline Schematic -->
+  <g transform="translate(690, 102)">
+    <!-- Outer Schematic Frame -->
+    <rect x="0" y="0" width="454" height="234" rx="14" fill="#070D17" fill-opacity="0.85" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="20" y="26" class="mono" font-size="10.5" fill="#475569" letter-spacing="2">PRODUCT_PIPELINE.SYS</text>
+
+    <!-- Animated Connecting Paths -->
+    <path d="M126 78 H166" stroke="#38BDF8" stroke-width="1.5" class="flow" opacity="0.75"/>
+    <path d="M294 78 H334" stroke="#38BDF8" stroke-width="1.5" class="flow" opacity="0.75"/>
+    <path d="M230 112 V142" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <path d="M126 172 H166" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <path d="M294 172 H334" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+    <!-- Node 01: SPEC -->
+    <g transform="translate(20, 48)">
+      <rect width="106" height="60" rx="10" fill="#0B1320" stroke="#1E293B" stroke-width="1.2"/>
+      <text x="12" y="22" class="mono" font-size="10" fill="#64748B">01 · SPEC</text>
+      <text x="12" y="42" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">System</text>
+    </g>
+
+    <!-- Node 02: CORE (Highlighted) -->
+    <g transform="translate(166, 48)">
+      <rect width="128" height="60" rx="10" fill="#091D2C" stroke="#38BDF8" stroke-width="1.4"/>
+      <text x="12" y="22" class="mono" font-size="10" fill="#38BDF8">02 · CORE</text>
+      <text x="12" y="42" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">API &amp; Logic</text>
+    </g>
+
+    <!-- Node 03: UI -->
+    <g transform="translate(334, 48)">
+      <rect width="100" height="60" rx="10" fill="#0B1320" stroke="#1E293B" stroke-width="1.2"/>
+      <text x="12" y="22" class="mono" font-size="10" fill="#64748B">03 · UI</text>
+      <text x="12" y="42" class="sans" font-size="13.5" font-weight="600" fill="#E2E8F0">Ship</text>
+    </g>
+
+    <!-- Secondary Layer Divider -->
+    <text x="20" y="136" class="mono" font-size="9.5" fill="#475569" letter-spacing="1.5">SECONDARY SIGNALS</text>
+
+    <!-- Secondary Node: DATA -->
+    <g transform="translate(20, 148)">
+      <rect width="106" height="54" rx="10" fill="#090F1A" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3"/>
+      <text x="12" y="21" class="mono" font-size="9.5" fill="#64748B">ALSO · DA</text>
+      <text x="12" y="39" class="sans" font-size="12.5" font-weight="500" fill="#94A3B8">Analytics</text>
+    </g>
+
+    <!-- Center Hub: DATA STORE -->
+    <g transform="translate(166, 148)">
+      <rect width="128" height="54" rx="10" fill="#090F1A" stroke="#1E293B" stroke-width="1.2"/>
+      <text x="12" y="21" class="mono" font-size="9.5" fill="#64748B">PERSISTENCE</text>
+      <text x="12" y="39" class="sans" font-size="12.5" font-weight="500" fill="#CBD5E1">SQL · NoSQL</text>
+    </g>
+
+    <!-- Secondary Node: ML -->
+    <g transform="translate(334, 148)">
+      <rect width="100" height="54" rx="10" fill="#090F1A" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3"/>
+      <text x="12" y="21" class="mono" font-size="9.5" fill="#64748B">ALSO · ML</text>
+      <text x="12" y="39" class="sans" font-size="12.5" font-weight="500" fill="#94A3B8">Models</text>
+    </g>
+  </g>
+</svg>
